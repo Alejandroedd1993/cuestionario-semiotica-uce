@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="es-EC">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Practica los conceptos de semiótica estudiados en clase con 40 preguntas y explicaciones para cada respuesta.">
+<meta name="theme-color" content="#faf9f5">
+<title>Cuaderno de práctica · Semiótica</title>
+<style>
+:root{color-scheme:light;--paper:#faf9f5;--ink:#182d25;--forest:#284d3d;--muted:#4c6055;--rule:#a8b6aa;--soft:#eff2eb;--good:#255038;--good-bg:#e8f2e7;--bad:#7b382a;--bad-bg:#fbefe9;--serif:Georgia,"Times New Roman",serif;--sans:"Segoe UI",Arial,sans-serif}
+*{box-sizing:border-box}
+body{background:var(--paper);margin:0;color:var(--ink);font:1rem/1.55 var(--sans)}
+[hidden]{display:none!important}
+button,summary{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
+button{background:none;border:0}
+:focus-visible{outline:3px solid #247399;outline-offset:4px}
+h1:focus,h2:focus,.notice:focus{outline:none}
+h1,h2,h3,p{margin:0}
+.shell{max-width:82rem;padding:0 clamp(1.15rem,4.8vw,5rem);margin:auto}
+.mast{min-height:5rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;border-bottom:1px solid var(--forest)}
+.brand{display:flex;align-items:center;gap:.65rem;color:var(--forest);font:600 clamp(1.45rem,3.2vw,2.45rem)/1 var(--serif)}
+.brand svg{width:1.14em;height:1.14em}
+.univ{font:clamp(.94rem,1.7vw,1.35rem)/1.3 var(--serif);text-align:right}
+#home{max-width:58rem;margin-inline:auto}
+.hero{padding:clamp(2rem,5vw,4.25rem) 0 clamp(1.5rem,3.5vw,2.75rem)}
+.eyebrow{font:1.15rem/1.4 var(--serif);color:var(--forest);margin-bottom:.75rem}
+h1,h2,h3{font-family:var(--serif);font-weight:500}
+.hero h1{font-size:clamp(3.15rem,5.7vw,4.9rem);line-height:1.05;letter-spacing:-.05em;color:#193b29}
+.intro{font-size:clamp(1rem,1.35vw,1.2rem);max-width:36em;margin-top:1.2rem;color:var(--muted)}
+.modes{border-top:1px solid var(--rule);padding:1.4rem 0 2.5rem}
+.modes h2,.summary h2{font-size:clamp(1.6rem,2.5vw,2.2rem);line-height:1.2;margin-bottom:1.05rem}
+.modes-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+.mode-choice{display:flex;flex-direction:column;align-items:stretch}.mode-choice .mode{flex:1}.mode-choice .textbutton{align-self:flex-start}
+.mode{padding:1.2rem 1.4rem;text-align:left;background:#fffefa;border:1px solid #748879;border-radius:6px;display:flex;flex-direction:column;align-items:flex-start;gap:.25rem}
+.mode strong{font:600 clamp(1.5rem,2vw,2rem)/1.2 var(--serif);color:var(--forest)}
+.mode span{color:var(--muted)}
+.mode:hover,.mode:focus-visible,.option:not([aria-disabled=true]):hover{background:var(--soft);border-color:var(--forest)}
+.quiz,.summary{max-width:52rem;margin:0 auto;padding:1.35rem 0 3.2rem}
+.subnav{display:flex;align-items:center;justify-content:space-between;gap:.8rem;margin-bottom:1.25rem;font-size:.96rem;color:var(--muted)}
+.textbutton{padding:.55rem .15rem;min-height:44px;color:var(--forest);text-decoration:underline;text-underline-offset:.23em}
+.meta{display:flex;gap:1rem;align-items:baseline;justify-content:space-between;margin:.25rem 0 .4rem}
+.meta strong{font-weight:620}
+progress{display:block;width:100%;height:.35rem;overflow:hidden;border:0;border-radius:5px;background:#d8e1d8;accent-color:var(--forest);margin-bottom:1.55rem}
+progress::-webkit-progress-bar{background:#d8e1d8}progress::-webkit-progress-value{background:var(--forest)}progress::-moz-progress-bar{background:var(--forest)}
+.topic{color:var(--muted);font-weight:600;margin:0 0 .55rem;font-size:.94rem}
+.quiz h1,.summary h1{font-size:clamp(1.65rem,3.05vw,2.55rem);line-height:1.22;letter-spacing:-.028em}
+.instruction{margin:.85rem 0;color:var(--muted)}
+.answers{display:grid;gap:.6rem}
+.option{display:flex;align-items:baseline;gap:.85rem;width:100%;min-height:3.2rem;padding:.8rem 1rem;border:1px solid var(--rule);border-radius:5px;text-align:left;background:#fffefa;line-height:1.45}
+.option[aria-disabled=true]{cursor:default}
+.letter{display:inline-grid;place-items:center;align-self:center;width:1.8rem;height:1.8rem;flex:none;border:1px solid #acb9af;border-radius:50%;font-size:.86rem;font-weight:600}
+.option.good{background:var(--good-bg);border-color:#70977a}
+.option.bad{background:var(--bad-bg);border-color:#b38373}
+.option .tag{display:block;font-size:.83rem;font-weight:650;margin-top:.22rem}
+.option.good .tag{color:var(--good)}.option.bad .tag{color:var(--bad)}
+.notice{margin:1.2rem 0 .8rem;padding:.25rem 0 .25rem 1rem;border-left:3px solid var(--good)}
+.notice.error{border-color:var(--bad)}
+.notice h2{font:650 1.12rem/1.4 var(--sans);margin-bottom:.3rem}
+.notice p+p{margin-top:.4rem}
+.primary{padding:.73rem 1.15rem;min-height:44px;border-radius:5px;background:var(--forest);color:white;font-weight:620}
+.primary:hover{background:#1a392b}
+.summary{padding-top:2.5rem}.summary h1{font-size:clamp(2.1rem,4.4vw,3.4rem)}
+.score{font-size:1.15rem;margin:1rem 0 1.5rem}
+.results{padding:0;margin:.7rem 0;list-style:none}
+.results li{display:flex;justify-content:space-between;gap:.85rem;border-bottom:1px solid #ccd6cc;padding:.58rem 0}
+.results b{white-space:nowrap;font-variant-numeric:tabular-nums}
+details{border:1px solid var(--rule);border-radius:5px;padding:.55rem .85rem;background:#fffefa;margin:1.4rem 0}
+summary{min-height:44px;padding:.6rem 0;font-weight:600}
+.review-item{border-top:1px solid #d6dfd6;padding:.9rem 0}
+.review-item h3{font:600 1.04rem/1.45 var(--sans);margin-bottom:.35rem}
+.review-item p{margin-top:.3rem}
+.summary .endbuttons{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:1.1rem}
+@media(max-width:640px){
+ .mast{min-height:3.75rem}.univ{max-width:11rem}.hero{padding:1.6rem 0 1.35rem}.hero h1{font-size:clamp(2.85rem,10.3vw,4rem)}.eyebrow{font-size:1rem;margin-bottom:.3rem}.intro{margin-top:.65rem}
+ .modes{padding:.95rem 0 1.25rem}.modes-grid{grid-template-columns:1fr;gap:.55rem}.mode{padding:.75rem 1rem}.modes h2{font-size:1.45rem;margin-bottom:.65rem}
+ .quiz{padding-top:.5rem}.subnav{margin-bottom:.5rem}progress{margin-bottom:1rem}.option{padding:.72rem}.quiz h1{font-size:1.55rem}.summary{padding-top:1.7rem}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+.picker{max-width:52rem;margin:0 auto;padding:1.35rem 0 3.2rem}
+.picker h1{font-size:clamp(1.8rem,3.05vw,2.55rem);line-height:1.2}
+.picker fieldset{border:0;padding:0;min-width:0;margin:1.2rem 0}
+.picker legend{font-weight:600;padding:0;margin-bottom:.3rem}
+.pick-all,.pick-topic{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:.7rem}
+.pick-all input,.pick-topic input{font:inherit;width:1.1rem;height:1.1rem;flex:none;accent-color:var(--forest)}
+.pick-topic{display:grid;grid-template-columns:auto 1fr auto;border-top:1px solid var(--rule);padding:.5rem 0}
+.pick-topic small{font-size:.86rem;color:var(--muted);white-space:nowrap}
+.picker-footer,.quiz-navigation{display:flex;align-items:center;gap:.6rem 1rem;flex-wrap:wrap}
+.picker-footer p{flex-basis:100%;font-weight:600}
+.primary:disabled{opacity:.6;cursor:default}
+@media(max-width:640px){.quiz .subnav{flex-wrap:wrap;gap:.1rem .6rem}.quiz-navigation{gap:.15rem .65rem}.picker{padding-top:.7rem}}
+</style>
+</head>
+<body><div class="shell">
+<header class="mast">
+ <div class="brand"><svg aria-hidden="true" viewBox="0 0 40 34" fill="none" stroke="currentColor" stroke-width="1.65"><path d="M20 29V8C14 4 8 4 2 6v21c6-2 12-2 18 2Zm0 0c6-4 12-4 18-2V6c-6-2-12-2-18 2"/></svg>Semiótica</div>
+ <span class="univ">Universidad Central del Ecuador</span>
+</header>
+<main>
+<section id="home" aria-labelledby="home-title">
+ <div class="hero"><p class="eyebrow">Cuaderno de práctica</p><h1 id="home-title" tabindex="-1">El estudio de los signos</h1><p class="intro">40 preguntas sobre los fundamentos de la semiótica, la historia del signo y el pensamiento de Peirce. Cada respuesta viene con una explicación.</p></div>
+ <div class="modes"><h2>Elige cómo practicar</h2><div class="modes-grid">
+ <div class="mode-choice"><button class="mode" id="ordered"><strong>Por temas</strong><span id="ordered-description">Elige uno o varios temas para practicar.</span></button>
+ <button class="textbutton" id="ordered-revised" aria-label="Comenzar la versión revisada en modo por temas" hidden>Comenzar la versión revisada</button></div>
+ <div class="mode-choice"><button class="mode" id="random"><strong>Aleatorio</strong><span id="random-description">Recorre las mismas 40 preguntas en un orden distinto.</span></button>
+ <button class="textbutton" id="random-revised" aria-label="Comenzar la versión revisada en modo aleatorio" hidden>Comenzar la versión revisada</button></div>
+ </div></div>
+</section>
+<section class="picker" id="topic-picker" hidden aria-labelledby="picker-title">
+ <div class="subnav"><span>Modo por temas</span><button class="textbutton" id="picker-home">Volver al inicio</button></div>
+ <h1 id="picker-title" tabindex="-1">Elige los temas que quieres practicar</h1>
+ <fieldset><legend>Temas del curso</legend>
+   <label class="pick-all"><input type="checkbox" id="select-all-topics"> Seleccionar todos</label>
+   <div id="topic-options"></div>
+ </fieldset>
+ <div class="picker-footer">
+   <p id="selection-count" role="status" aria-live="polite" aria-atomic="true"></p>
+   <button class="primary" id="topic-start" disabled>Comenzar práctica</button>
+   <button class="textbutton" id="topic-revised" hidden>Comenzar la versión revisada</button>
+ </div>
+</section>
+<section class="quiz" id="quiz" hidden aria-labelledby="question">
+ <div class="subnav"><span id="mode"></span><div class="quiz-navigation"><button class="textbutton" id="change-topics" hidden>Cambiar temas</button><button class="textbutton" id="home-link">Volver al inicio</button></div></div>
+ <div class="meta"><strong id="position"></strong></div><progress id="progress" max="40" value="0" aria-label="Preguntas respondidas"></progress>
+ <p class="topic" id="topic"></p><h1 id="question" tabindex="-1"></h1><p class="instruction">Elige una respuesta.</p>
+ <div id="answers" class="answers" role="group" aria-labelledby="question"></div>
+ <div id="feedback" hidden class="notice" tabindex="-1" aria-labelledby="verdict" aria-describedby="reason correct-reason"><h2 id="verdict"></h2><p id="reason"></p><p id="correct-reason"></p></div>
+ <button id="next" class="primary" hidden>Siguiente pregunta</button>
+</section>
+<section class="summary" id="finished" hidden aria-labelledby="results-title">
+ <p class="eyebrow" id="result-mode"></p><h1 id="results-title" tabindex="-1">Práctica completada</h1><p id="score" class="score"></p>
+ <h2>Aciertos por tema</h2><ul class="results" id="results"></ul>
+ <details id="review"><summary id="review-label"></summary><div id="review-list"></div></details>
+ <div class="endbuttons"><button class="primary" id="repeat">Practicar otra vez</button><button class="textbutton" id="end-topics" hidden>Cambiar temas</button><button class="textbutton" id="end-home">Volver al inicio</button></div>
+</section><noscript>Activa JavaScript en el navegador para responder el cuestionario.</noscript>
+</main></div>
+<script type="application/json" id="question-bank">[{"id":"S01","topic":"fundamentos","q":"¿Qué problema estudia la semiótica?","options":[{"text":"Cómo se mide la intensidad física de una señal.","why":"La intensidad describe una propiedad física. La pregunta semiótica es qué representa esa señal para quien la interpreta."},{"text":"Cómo algo llega a significar para alguien en una situación.","why":"La semiótica estudia los signos y los procesos mediante los cuales se produce e interpreta sentido."},{"text":"Cómo se comprueba la corrección gramatical de una frase.","why":"La corrección gramatical se evalúa según normas de una lengua. La semiótica también puede estudiar el sentido de imágenes, gestos y objetos."}],"correct":1},{"id":"S02","topic":"fundamentos","q":"Una estudiante ve «Silencio» a la entrada de la biblioteca y entiende que debe bajar la voz. ¿Qué parte de la escena constituye una semiosis?","options":[{"text":"Que las letras del cartel estén impresas en tinta negra.","why":"La tinta hace visible la palabra. El proceso de semiosis se reconoce en cómo la estudiante comprende qué se le pide."},{"text":"Que la biblioteca tenga un reglamento de uso.","why":"El reglamento forma parte del contexto. El proceso de semiosis ocurre cuando la estudiante interpreta el cartel a la luz de ese contexto."},{"text":"Que la estudiante interprete el cartel como una petición.","why":"La semiosis ocurre cuando el cartel adquiere para la estudiante el sentido de una petición en ese lugar."}],"correct":2},{"id":"S03","topic":"fundamentos","q":"En un homenaje hay una silla vacía con un nombre y una fotografía. ¿Cuál de estas frases registra una observación que serviría de base para una interpretación?","options":[{"text":"En la silla se ven un nombre escrito y una fotografía.","why":"El nombre y la fotografía se pueden señalar en la escena. Son evidencias para discutir a quién representa la silla."},{"text":"La silla expresa la admiración del público.","why":"La admiración es una lectura posible de la actitud del público. Harían falta detalles que la respalden."},{"text":"La silla representa el recuerdo de una persona.","why":"Esta frase propone qué significa la silla. Los detalles visibles que apoyan esa lectura son el nombre y la fotografía."}],"correct":0},{"id":"S04","topic":"fundamentos","q":"Un equipo analiza cómo se relacionan las palabras de un aviso. Después compara cómo lo reciben sus lectores en dos situaciones. ¿Qué cambio de enfoque ilustra este recorrido en la clasificación de Zecchetto?","options":[{"text":"De la primera generación, centrada en la estructura, a la segunda, interesada en la interpretación de los textos.","why":"El punto de partida sí es el análisis de la estructura. El segundo análisis compara específicamente dos situaciones de recepción, énfasis de la tercera generación."},{"text":"De la segunda generación, interesada en la interpretación de los textos, a la tercera, centrada en la interacción y la recepción.","why":"La comparación final sí aborda la recepción. El primer análisis examina las relaciones internas entre palabras, un énfasis de la primera generación."},{"text":"De la primera generación, centrada en la estructura, a la tercera, interesada en la interacción y la recepción.","why":"Primero se estudia la organización interna del aviso. Después se pregunta cómo influyen las circunstancias de sus lectores. Son dos énfasis que pueden aplicarse a un mismo texto."}],"correct":2},{"id":"S05","topic":"fundamentos","q":"¿Qué estudia la propuesta de semiología de Saussure presentada en la primera clase?","options":[{"text":"La producción y propagación de los sonidos del habla.","why":"La producción y propagación de sonidos pertenecen al estudio físico del habla. La propuesta de Saussure abarca sistemas de signos y sus usos sociales."},{"text":"El funcionamiento de los signos en la vida social.","why":"Saussure sitúa la lengua entre los sistemas de signos que se usan en sociedad. La semiología estudiaría esos sistemas y las relaciones que los organizan."},{"text":"El origen individual de las ideas que cada persona desea expresar.","why":"La intención de un hablante influye en lo que dice. Saussure pregunta por los sistemas compartidos que permiten que las expresiones signifiquen."}],"correct":1},{"id":"S06","topic":"naturaleza","q":"En clase se compara el hambre con la costumbre de servir sopa al empezar el almuerzo. ¿Cómo se relacionan naturaleza y cultura en este ejemplo?","options":[{"text":"El hambre es corporal y la costumbre organiza cómo se responde a ella.","why":"Una misma práctica implica una necesidad de alimentación y formas aprendidas de preparar, ordenar y compartir la comida."},{"text":"El hambre y el orden de los platos son respuestas aprendidas en la mesa.","why":"La convivencia enseña cuándo y cómo comer. La necesidad de alimentarse tiene una dimensión fisiológica."},{"text":"El organismo determina que la sopa se sirva al comienzo.","why":"La necesidad de alimento no prescribe un menú ni un orden. Esos detalles varían con la práctica familiar o social."}],"correct":0},{"id":"S07","topic":"naturaleza","q":"Dos compañeras se saludan chocando los puños al entrar al aula. ¿Qué explica que ambas reconozcan ese contacto como un saludo?","options":[{"text":"Ambas sienten la presión del contacto en la piel.","why":"La presión permite percibir físicamente el gesto. Su sentido como saludo depende de un uso reconocido."},{"text":"Comparten un uso aprendido del gesto en esa situación.","why":"Reconocer un saludo exige relacionar el movimiento con una manera de iniciar el encuentro que ambas conocen."},{"text":"El gesto expresa el grado de amistad que une a las dos.","why":"El saludo no permite establecer cuán cercanas son. La pregunta pide explicar por qué reconocen qué están haciendo."}],"correct":1},{"id":"S08","topic":"naturaleza","q":"Un grupo afirma que «lo natural es almorzar sopa primero» porque así se hace en sus hogares. ¿Qué proceso ilustra esa afirmación?","options":[{"text":"Transmisión de una receta.","why":"Transmitir una receta enseña cómo preparar un plato. La afirmación da por natural una manera aprendida de ordenar la comida."},{"text":"Formación de una necesidad fisiológica.","why":"El hambre es una necesidad fisiológica. La repetición del menú no convierte en necesidad corporal el orden de los platos."},{"text":"Naturalización de una costumbre.","why":"El grupo toma una práctica aprendida y familiar como si estuviera determinada por la naturaleza."}],"correct":2},{"id":"S09","topic":"naturaleza","q":"Un anuncio muestra a una mujer rubia junto a una cerveza dorada y dice «Una rubia de gran clase». ¿Qué sustenta la lectura de que asocia la bebida con el prestigio?","options":[{"text":"La expresión «de gran clase» vincula una valoración social con la figura y la bebida.","why":"La pieza combina un término aplicable a ambas, «rubia», con una valoración cultural de distinción."},{"text":"El color de la bebida indica que se usa una receta costosa.","why":"El color se observa, pero el anuncio no informa sobre el costo de la receta. El indicio de prestigio está en la expresión «de gran clase»."},{"text":"El rostro de la mujer revela qué piensa sobre el precio.","why":"La imagen no ofrece acceso a su pensamiento ni al precio. El texto sí permite analizar qué valor social se atribuye al producto."}],"correct":0},{"id":"S10","topic":"naturaleza","q":"Una estudiante aprende de su abuela una receta y luego la prepara con otros ingredientes que tiene en casa. ¿Qué rasgo de las prácticas culturales ilustra este ejemplo?","options":[{"text":"Que su sentido depende de conservar la receta tal como se recibió.","why":"La continuidad de la práctica puede incluir cambios. Aquí la estudiante reconoce la receta familiar y adapta su preparación."},{"text":"Que se aprenden de otras personas y pueden transformarse al ponerse en práctica.","why":"La abuela transmite una manera de cocinar y la estudiante la adapta. En la lectura de Zecchetto, la cultura permite repetir lo aprendido y crear formas nuevas."},{"text":"Que una preferencia individual explica por sí sola cómo nació la práctica.","why":"El gusto personal podría influir en una modificación. El caso también muestra una forma de cocinar que ya se compartía antes de que la estudiante la aprendiera."}],"correct":1},{"id":"S11","topic":"grecia","q":"En la comparación de la caverna que comenta Zecchetto al explicar a Platón, ¿qué ilustran las sombras que ven los prisioneros?","options":[{"text":"Que una apariencia sensible puede remitir a algo de lo que solo ofrece un conocimiento parcial.","why":"Se ve una sombra proyectada sin conocer plenamente aquello que la produce. Zecchetto recurre a esta comparación para explicar el alcance limitado del conocimiento sensible en Platón."},{"text":"Que reconocer el contorno de una cosa permite conocerla tal como es.","why":"Una sombra permite reconocer algunos rasgos visibles. El límite que interesa a Platón aparece cuando se toma esa apariencia por la realidad que se quiere conocer."},{"text":"Que el vínculo entre una sombra y aquello que representa depende de cómo se acuerde nombrarla.","why":"El acuerdo sobre los nombres es otro problema que examina Platón. En la comparación de la caverna importa qué se puede conocer cuando solo se percibe una apariencia."}],"correct":0},{"id":"S12","topic":"grecia","q":"En el Crátilo de Platón, ¿sobre qué discrepan quienes defienden la naturaleza o la convención al hablar de los nombres?","options":[{"text":"Sobre qué hace verdadera una afirmación acerca de una cosa.","why":"Evaluar si una afirmación es verdadera exige considerar qué se dice. El debate planteado se refiere a la relación entre el nombre y aquello que nombra."},{"text":"Sobre qué hace reconocible la voz de quien pronuncia un nombre.","why":"Reconocer una voz permite identificar al hablante. La discusión en el Crátilo pone en cuestión el fundamento del nombre."},{"text":"Sobre qué hace adecuado un nombre para la cosa que designa.","why":"Unos apelan a un ajuste natural entre nombre y cosa. Otros explican la denominación por el acuerdo y la costumbre."}],"correct":2},{"id":"S13","topic":"grecia","q":"Para Aristóteles, ¿qué diferencia a «La puerta está abierta» de la expresión aislada «puerta»?","options":[{"text":"La oración tiene significado porque contiene más de una palabra.","why":"El nombre «puerta» también significa. La diferencia relevante es que la oración afirma algo sobre lo nombrado."},{"text":"La oración afirma algo que puede ser verdadero o falso.","why":"La oración atribuye un estado a la puerta. Se puede comprobar si está abierta, mientras que el nombre aislado solo la designa."},{"text":"La oración establece por primera vez qué significa «puerta».","why":"Quien escucha puede conocer ya el significado de «puerta». La oración usa ese nombre para decir cómo está la puerta."}],"correct":1},{"id":"S14","topic":"grecia","q":"En la distinción de los estoicos entre el sonido, lo significado y la cosa, ¿qué es lo significado cuando alguien pronuncia «Dión»?","options":[{"text":"Lo que entiende por ese nombre quien conoce la lengua.","why":"Los estoicos distinguen lo que se comprende al oír la expresión tanto de su sonido como de la persona a la que remite."},{"text":"La voz audible de quien dice el nombre.","why":"La voz es el sonido que incluso puede oír quien desconoce la lengua. Lo significado es el contenido comprendido."},{"text":"La persona de Dión a quien se refiere el hablante.","why":"La persona es el referente del nombre. Los estoicos lo distinguen del contenido que se entiende al oírlo."}],"correct":0},{"id":"S15","topic":"grecia","q":"Para Aristóteles, ¿por qué dos lenguas pueden usar sonidos distintos para nombrar la misma cosa?","options":[{"text":"Porque al cambiar los sonidos cambia la cosa que se nombra.","why":"Una persona puede referirse a la misma mesa en dos lenguas. Lo que cambia en el ejemplo es la forma lingüística."},{"text":"Porque cada hablante fija el significado al pronunciar el nombre.","why":"Para que un nombre funcione en una lengua, otros hablantes deben reconocer su uso. La elección individual no explica por sí sola esa comprensión."},{"text":"Porque el uso de cada lengua establece qué sonidos funcionan como nombres.","why":"La relación del nombre pronunciado con lo que significa depende de una convención lingüística. Así pueden diferir los nombres sin que cambie la cosa."}],"correct":2},{"id":"S16","topic":"medioevo_modernidad","q":"En la distinción de Agustín, una columna de humo permite advertir un fuego. ¿Qué convertiría ese humo en un signo dado, es decir, emitido para comunicar?","options":[{"text":"Que una persona lo vea y concluya que hay fuego.","why":"Sacar esa conclusión muestra que el humo funciona como indicio natural. Por sí solo, el acto de observarlo no implica que alguien lo haya enviado como aviso."},{"text":"Que una persona lo produzca deliberadamente para avisar a otra.","why":"El criterio es la intención de comunicar algo a alguien. El humo también puede indicar naturalmente un fuego sin que se haya producido como aviso."},{"text":"Que el humo sea visible desde una distancia mayor.","why":"La distancia afecta la percepción del humo. Para considerarlo signo dado hay que establecer que alguien lo emplea con intención comunicativa."}],"correct":1},{"id":"S17","topic":"medioevo_modernidad","q":"Según Tomás de Aquino, ¿qué papel cumple el concepto cuando alguien comprende la palabra «árbol»?","options":[{"text":"Media entre la palabra escuchada y las cosas a las que esta se refiere.","why":"Comprender «árbol» supone captar intelectualmente qué nombra la palabra. Esa mediación permite referirse también a árboles que no están presentes."},{"text":"Conserva los rasgos visibles de un árbol que la persona recuerda.","why":"Recordar los rasgos de un ejemplar produce una imagen particular. El concepto permite reconocer como árboles ejemplares de formas y tamaños diferentes."},{"text":"Permite reconocer la secuencia de sonidos que forma la palabra «árbol».","why":"Reconocer una secuencia sonora permite distinguir esa palabra al oírla. Comprender qué nombra requiere relacionarla, por medio del concepto, con los árboles."}],"correct":0},{"id":"S18","topic":"medioevo_modernidad","q":"Para Ockham, los términos pueden ser mentales, hablados o escritos. ¿Qué distingue al término mental «árbol» de la palabra escrita en español?","options":[{"text":"El concepto se elige por convenio y la escritura reproduce la forma natural del árbol.","why":"Esta opción invierte la distinción. Un alfabeto usa marcas aprendidas y el concepto, para Ockham, es un signo natural."},{"text":"El concepto designa un ejemplar y la palabra escrita siempre designa la especie.","why":"La diferencia entre concepto y escritura concierne a su modo de significar. Tanto un concepto como una expresión pueden intervenir en una referencia particular."},{"text":"El concepto significa naturalmente y la palabra escrita significa por convención.","why":"Ockham concibe el concepto como signo natural de las cosas. En cambio, aprendemos qué significan las expresiones escritas de cada lengua."}],"correct":2},{"id":"S19","topic":"medioevo_modernidad","q":"Según Zecchetto, ¿cómo influyó el racionalismo cartesiano en la búsqueda de una gramática general en Port Royal?","options":[{"text":"Las lenguas podrían compartir principios porque expresan operaciones de pensamiento comunes, aunque utilicen palabras distintas.","why":"Port Royal buscó en las operaciones de la mente un fundamento para explicar lo que las lenguas tienen en común. Por eso la diversidad de palabras es compatible con la idea de una gramática general."},{"text":"Las lenguas compartirían reglas porque sus palabras procederían de un mismo idioma que se podría reconstruir.","why":"Reconstruir una lengua antepasada es una cuestión histórica. Port Royal buscaba el fundamento de los principios comunes en el funcionamiento del pensamiento."},{"text":"Las lenguas podrían compartir una gramática si sus hablantes adoptaran las mismas normas de uso.","why":"Esta explicación supone que habría que unificar las prácticas lingüísticas. La gramática general de Port Royal busca principios comunes que ya operarían en lenguas diferentes."}],"correct":0},{"id":"S20","topic":"medioevo_modernidad","q":"Alguien dibuja un plano para indicar cómo llegar a un aula. ¿Qué distingue la pregunta de Agustín sobre los signos dados de la pregunta de la Lógica de Port Royal sobre la representación?","options":[{"text":"Agustín preguntaría por el parecido del plano con el edificio. Port Royal preguntaría cómo el plano hace pensar en el lugar.","why":"La segunda pregunta sí corresponde a Port Royal. Para Agustín, un signo es dado cuando se usa con intención de comunicar, tenga o no parecido con lo que señala."},{"text":"Agustín preguntaría qué se busca comunicar al dar el plano. Port Royal preguntaría cómo la idea del plano remite a la del lugar.","why":"El recorrido se comunica deliberadamente, por lo que el plano funciona aquí como signo dado. Port Royal distingue entre la idea de aquello que representa y la de aquello representado."},{"text":"Agustín preguntaría qué se busca comunicar al dar el plano. Port Royal preguntaría si el recorrido dibujado es fácil de seguir.","why":"La primera pregunta sí corresponde a los signos dados de Agustín. La facilidad de uso es otro asunto. Para Port Royal interesa cómo, al considerar el plano como signo, pensamos en el lugar."}],"correct":1},{"id":"S21","topic":"investigacion","q":"Para Peirce, ¿qué rasgo permite reconocer una creencia como hábito?","options":[{"text":"Orienta lo que esperamos y cómo nos disponemos a actuar.","why":"Una creencia establece una disposición relativamente estable. Si el equipo cree que A raya B, espera una marca y elige A para realizar la prueba."},{"text":"Expresa la sorpresa que sentimos ante un resultado inesperado.","why":"La sorpresa puede poner en cuestión una creencia. La creencia se reconoce en la expectativa y la conducta que ya orientaban al grupo antes del resultado."},{"text":"Consiste en el procedimiento con que contrastamos una hipótesis.","why":"Contrastar una hipótesis es parte de la investigación. La creencia es el hábito que orienta nuestras expectativas y decisiones."}],"correct":0},{"id":"S22","topic":"investigacion","q":"Un equipo esperaba que el material A rayara al material B. En una prueba no aparece la marca. Según Peirce, ¿cómo debería responder el equipo a la duda que suscita ese resultado?","options":[{"text":"Invertir la comparación de dureza tomando como base ese ensayo.","why":"Que A no haya dejado una marca en B plantea una duda sobre las condiciones del ensayo o la creencia previa. Todavía falta comprobar si B raya A."},{"text":"Descartar ese ensayo tomando como base el acuerdo previo del equipo.","why":"El acuerdo explica por qué el equipo esperaba una raya. Para decidir qué concluir del ensayo debe investigar por qué el resultado se apartó de esa expectativa."},{"text":"Verificar las muestras, repetir el ensayo y reconsiderar la comparación.","why":"La discrepancia da una razón para investigar. La disposición a mantener, precisar o corregir la creencia según las nuevas pruebas expresa el falibilismo."}],"correct":2},{"id":"S23","topic":"investigacion","q":"Considera primero el sonido seco que podría tener un golpe en la mesa. Considera después el golpe que interrumpió una conversación concreta. ¿Qué categorías corresponden a estos dos aspectos, en ese orden?","options":[{"text":"Secundidad y primeridad.","why":"El primer aspecto es una cualidad posible del sonido, propia de la primeridad. La interrupción ocurrió de hecho y corresponde a la secundidad."},{"text":"Primeridad y secundidad.","why":"La primeridad permite considerar la cualidad del sonido. La secundidad, también llamada segundidad, se aprecia en el encuentro efectivo entre el golpe y quienes conversaban."},{"text":"Primeridad y terceridad.","why":"La primera categoría sí corresponde a la cualidad. En el segundo caso se describe una interrupción efectiva. La terceridad intervendría si una regla diera al golpe el sentido de terminar un turno."}],"correct":1},{"id":"S24","topic":"investigacion","q":"En un debate, levantar la mano significa pedir la palabra porque el grupo acordó ese uso. ¿Qué categoría explica la función de ese acuerdo?","options":[{"text":"Terceridad","why":"El acuerdo media entre el movimiento visible y su sentido. Su carácter general permite reconocer esa petición en intervenciones sucesivas."},{"text":"Primeridad","why":"La primeridad permite considerar una cualidad, como la forma visible de la mano. La función de la regla compartida corresponde a la terceridad."},{"text":"Secundidad","why":"La secundidad permite considerar el gesto que ocurrió en esa sesión. El acuerdo que le da sentido en diversas ocasiones corresponde a la terceridad."}],"correct":0},{"id":"S25","topic":"triada","q":"Ana conoce el horario escolar. Al oír el timbre de las diez, entiende que empezó el recreo y puede salir. Desde su perspectiva, ¿cuáles son el representamen, el objeto y el interpretante, en ese orden?","options":[{"text":"El inicio del recreo, el toque del timbre y la comprensión de Ana de que puede salir.","why":"Los dos primeros elementos están invertidos. Ana percibe el sonido del timbre y, por medio de él, reconoce el acontecimiento anunciado, el inicio del recreo."},{"text":"El toque del timbre, el inicio del recreo y la comprensión de Ana de que puede salir.","why":"El sonido funciona como representamen del acontecimiento que anuncia, el inicio del recreo. El interpretante es lo que Ana entiende al reconocer el aviso."},{"text":"El toque del timbre, la comprensión de Ana de que puede salir y el inicio del recreo.","why":"El sonido sí es el representamen. El objeto es el acontecimiento anunciado, mientras que la comprensión que Ana alcanza ocupa el lugar del interpretante."}],"correct":1},{"id":"S26","topic":"triada","q":"En una asamblea se levanta la mano para votar o para pedir la palabra. Lucía levanta la mano y la moderadora añade su nombre a la lista de intervenciones. ¿Qué conclusión sobre la interpretación de la moderadora tiene mayor respaldo?","options":[{"text":"Lo entendió como un voto porque en esa asamblea se vota a mano alzada.","why":"La práctica de votar a mano alzada hace posible esa lectura. La inscripción en la lista de intervenciones aporta evidencia más específica a favor de una petición de turno."},{"text":"Ambas lecturas tienen igual respaldo porque se emplea el mismo gesto.","why":"El gesto aislado admite ambas lecturas. También conocemos la respuesta de la moderadora, que registró a Lucía entre quienes iban a intervenir."},{"text":"Lo entendió como una petición de turno porque registró a Lucía entre los oradores.","why":"La anotación muestra qué hizo la moderadora al ver la mano. Incorporar a Lucía a la lista de quienes hablarán respalda que interpretó el gesto como una petición de turno."}],"correct":2},{"id":"S27","topic":"triada","q":"Julia ve el aviso del cinturón y entiende que debe abrochárselo. ¿Qué designa el interpretante en esta descripción?","options":[{"text":"La comprensión de que corresponde abrocharse el cinturón.","why":"El interpretante es el efecto de sentido producido por el aviso. El relato precisa ese efecto al decir qué entendió Julia."},{"text":"La pasajera que reconoce la señal delante de su asiento.","why":"Julia es la intérprete, es decir, la persona que interpreta. El interpretante es la comprensión que la señal produce en ella."},{"text":"La señal luminosa que Julia observa desde su asiento.","why":"La señal encendida es el representamen que Julia percibe. El interpretante aparece en lo que ella entiende acerca del uso del cinturón."}],"correct":0},{"id":"S28","topic":"triada","q":"Una persona ve nubes oscuras y sale con paraguas porque espera lluvia. Su vecina solo ve que lleva un paraguas y piensa que puede llover. ¿Cómo continúa aquí la semiosis?","options":[{"text":"La vecina toma las nubes como signo al igual que la primera persona.","why":"El relato precisa que la vecina solo vio salir a la persona con paraguas. Su interpretación parte de ese acto visible."},{"text":"La respuesta a las nubes funciona como un nuevo signo para la vecina.","why":"Llevar paraguas expresa la primera interpretación. Al observar ese acto, la vecina formula a su vez una interpretación sobre la posible lluvia."},{"text":"La coincidencia de ambas interpretaciones confirma que ya está lloviendo.","why":"Las dos personas anticipan una posibilidad. La continuidad semiótica consiste en que la respuesta de la primera se convierte en signo para la segunda."}],"correct":1},{"id":"S29","topic":"objetos","q":"Un cuadro muestra a Napoleón en su despacho y otro lo muestra a caballo. ¿Qué comparten ambos retratos como objeto dinámico?","options":[{"text":"La faceta de gobernante que destaca el primer cuadro.","why":"Esa faceta pertenece al modo en que el primer retrato presenta a Napoleón. El objeto dinámico común es la persona histórica a la que remiten ambas obras."},{"text":"La impresión que cada retrato produce en quien lo observa.","why":"La impresión efectiva corresponde al interpretante dinámico de cada observación. El objeto dinámico compartido es Napoleón Bonaparte."},{"text":"La persona histórica de Napoleón a la que remiten los dos cuadros.","why":"Los retratos presentan facetas distintas de una misma persona histórica. Esa persona constituye el objeto dinámico de ambas representaciones."}],"correct":2},{"id":"S30","topic":"objetos","q":"Un retrato muestra a Napoleón de pie junto a un escritorio con documentos. ¿Cuál es el objeto inmediato de este signo?","options":[{"text":"El lienzo pintado que el público observa en la sala.","why":"El cuadro funciona como signo. Su objeto inmediato es Napoleón bajo el aspecto que la pintura muestra, en este caso el gobernante en su despacho."},{"text":"Napoleón tal como la pintura lo presenta en su despacho.","why":"El objeto inmediato es el objeto bajo el aspecto que el signo ofrece. El escritorio y los documentos contribuyen a presentar aquí a Napoleón como gobernante."},{"text":"La trayectoria de Napoleón que puede reconstruirse con otras fuentes.","why":"Otras fuentes permiten conocer más sobre la persona histórica. El objeto inmediato se limita a Napoleón tal como este retrato lo presenta."}],"correct":1},{"id":"S31","topic":"objetos","q":"En un retrato, Napoleón aparece a caballo y señala con el brazo levantado. ¿Qué afirmación describe el interpretante inmediato?","options":[{"text":"La posibilidad de reconocer un gesto de mando a partir de esos rasgos.","why":"El interpretante inmediato es la posibilidad de interpretación que ofrece el signo. La composición permite esa lectura incluso antes de conocer la respuesta de un espectador."},{"text":"La lectura que una estudiante comunica después de observar esos rasgos.","why":"Una lectura que alguien comunica ya ocurrió en una situación concreta. Es un interpretante dinámico. El inmediato concierne a la posibilidad de lectura que brinda la obra."},{"text":"La persona histórica a la que remite la figura que hace el gesto.","why":"La persona histórica es el objeto dinámico. El interpretante inmediato concierne a lo que se puede comprender a partir de la configuración del signo."}],"correct":0},{"id":"S32","topic":"objetos","q":"¿Qué dato documenta un interpretante dinámico del retrato de Napoleón a caballo?","options":[{"text":"El cuadro muestra a Napoleón sobre un caballo encabritado.","why":"Esta descripción delimita cómo aparece el personaje en la obra. Para documentar un interpretante dinámico hace falta conocer un efecto que tuvo en una ocasión concreta."},{"text":"La postura del caballo permite al público leer la escena como peligrosa.","why":"Esa formulación identifica una lectura disponible, propia del interpretante inmediato. El dinámico requiere una respuesta que haya ocurrido."},{"text":"Una estudiante cuenta que al ver el caballo sintió peligro.","why":"El interpretante dinámico es el efecto que el signo produce en una ocasión concreta. El testimonio documenta lo que sintió la estudiante al observar la obra."}],"correct":2},{"id":"S33","topic":"clasificaciones","q":"McNabb compara una pelota de golf con la Luna llena. Si examinamos el signo en sí mismo, ¿qué funciona como cualisigno en esa comparación?","options":[{"text":"La blancura y la redondez que permiten evocar la Luna.","why":"El cualisigno es una cualidad en cuanto significa. Aquí el color y la forma pueden evocar la Luna llena al encarnarse en la pelota."},{"text":"La pelota individual que ocupa un lugar en esta maqueta.","why":"La pelota considerada como ejemplar situado corresponde al sinsigno. La pregunta se refiere a las cualidades que permiten evocar la Luna."},{"text":"La convención de usar una pelota en los trofeos de golf.","why":"Esa convención es una regla repetible y funciona como legisigno. En la comparación con la Luna, el cualisigno está en la blancura y la redondez de la pelota."}],"correct":0},{"id":"S34","topic":"clasificaciones","q":"En un reloj hecho con doce pelotas iguales, una pelota concreta ocupa el lugar de las tres. Considerada como signo individual en esa posición, ¿cómo se clasifica?","options":[{"text":"Como legisigno.","why":"El legisigno sería la regla general que organiza la esfera. Aquí se analiza la pelota particular que ocupa una posición en ese reloj."},{"text":"Como cualisigno.","why":"Su blancura y redondez son cualidades compartidas por las doce pelotas. Lo decisivo en esta pregunta es la presencia individual de una de ellas en un lugar determinado."},{"text":"Como sinsigno.","why":"El sinsigno es una cosa o un acontecimiento individual que significa. Esta pelota concreta ocupa el lugar de las tres en esa esfera."}],"correct":2},{"id":"S35","topic":"clasificaciones","q":"Un torneo entrega cada año un trofeo con una pelota de golf para distinguir al campeón. ¿Qué corresponde al legisigno?","options":[{"text":"La pelota concreta que remata el trofeo de este año.","why":"Ese ejemplar particular puede realizar la regla. El legisigno es la práctica general que da a cada trofeo su función de reconocimiento."},{"text":"La convención de reconocer al campeón mediante ese trofeo.","why":"El legisigno es una regla general que significa a través de sus ejemplares. La misma convención da sentido a la entrega del trofeo en distintas ediciones."},{"text":"La forma redonda de la pelota colocada en el trofeo.","why":"La forma redonda es una cualidad. El legisigno está en la convención repetible que convierte la entrega del trofeo en reconocimiento al campeón."}],"correct":1},{"id":"S36","topic":"clasificaciones","q":"En un cuadro, reconocemos un caballo porque la silueta pintada se parece al animal. ¿Qué tipo de signo es la silueta si atendemos a esa relación con su objeto?","options":[{"text":"Un ícono.","why":"El ícono representa por semejanza. Los rasgos de la silueta permiten reconocer el animal por la forma que comparten."},{"text":"Un índice.","why":"El índice remite a su objeto por una conexión de hecho, como una huella que el animal dejó. El caso descrito se apoya en la semejanza de las formas."},{"text":"Un símbolo.","why":"El símbolo se vincula con el objeto por un hábito o convención. En este caso reconocemos al animal por el parecido de la silueta con su forma."}],"correct":0},{"id":"S37","topic":"clasificaciones","q":"El viento hace girar una veleta. ¿Por qué su orientación funciona como índice de la dirección del viento?","options":[{"text":"Porque la figura de la flecha reproduce la apariencia del viento.","why":"La semejanza explicaría un ícono. Lo que permite inferir la dirección es que el viento mueve efectivamente la veleta."},{"text":"Porque la fuerza del viento produce esa orientación concreta.","why":"El índice remite al objeto por una conexión de hecho. Aquí la dirección observada depende físicamente del viento que actúa sobre la veleta."},{"text":"Porque el observador aprendió los nombres de los puntos cardinales.","why":"Los nombres de los puntos cardinales son convenciones que permiten expresar la lectura. El carácter indicial deriva de la conexión física entre el viento y la veleta."}],"correct":1},{"id":"S38","topic":"clasificaciones","q":"En una asamblea, la tarjeta azul significa «solicito la palabra» por acuerdo del grupo. Según su relación con la petición de turno, ¿qué tipo de signo es la tarjeta?","options":[{"text":"Un índice.","why":"Que alguien levante una tarjeta es un hecho observable. Lo que vincula el color azul con la petición de turno es el acuerdo del grupo, fundamento de su función simbólica."},{"text":"Un ícono.","why":"La tarjeta sería icónica de la petición si la representara por parecido. En esta asamblea el significado del color procede de una regla compartida."},{"text":"Un símbolo.","why":"El símbolo remite a su objeto mediante un hábito o una convención. El grupo atribuyó al azul el sentido de pedir la palabra."}],"correct":2},{"id":"S39","topic":"clasificaciones","q":"Compara «a caballo» con «Napoleón aparece a caballo en este cuadro». En ese orden, ¿cómo se clasifican las dos expresiones según lo que presentan al interpretante?","options":[{"text":"Rema y dicisigno.","why":"«A caballo» ofrece una característica que podría atribuirse a alguien. La oración completa afirma algo que puede juzgarse verdadero o falso respecto del cuadro."},{"text":"Dicisigno y argumento.","why":"«A caballo» por sí solo no afirma un hecho. La segunda expresión sí lo afirma, pero no ofrece premisas de las que se derive una conclusión."},{"text":"Argumento y rema.","why":"La primera expresión ofrece una característica posible. Para ser argumento tendría que presentar razones. La segunda ya formula una afirmación sobre el cuadro."}],"correct":0},{"id":"S40","topic":"clasificaciones","q":"¿Cuál de estas expresiones funciona como argumento en la clasificación de Peirce?","options":[{"text":"«El timbre de este colegio suena a las diez en los días de clase».","why":"La oración afirma una regularidad y se puede contrastar con el horario. Para constituir un argumento tendría que ofrecer esa información como razón para una conclusión."},{"text":"«El recreo empieza a las diez y ya son las diez, así que empieza el recreo».","why":"El horario y la hora actual funcionan como premisas. La expresión presenta el comienzo del recreo como conclusión que se sigue de ambas."},{"text":"«El timbre sonó a las diez y varias estudiantes salieron hacia el patio».","why":"La oración informa de dos sucesos. Presentarlos juntos no equivale a usar uno como razón para derivar una conclusión."}],"correct":1}]</script>
+<script type="application/json" id="topic-names">{"fundamentos":"Definición y evolución de la semiótica","naturaleza":"Naturaleza y cultura","grecia":"El signo en Grecia","medioevo_modernidad":"Del Medioevo a Descartes y Port Royal","investigacion":"Peirce: investigación y categorías de la experiencia","triada":"La tríada del signo y la semiosis","objetos":"Objeto e interpretante: inmediato y dinámico","clasificaciones":"Las tres clasificaciones del signo"}</script>
+<script type="application/json" id="previous-items">{"S04":{"id":"S04","topic":"fundamentos","q":"En una biblioteca se lee el aviso «Conversa en voz baja». Según la periodización de Zecchetto, ¿qué pregunta orienta el análisis hacia el contexto de recepción?","options":[{"text":"¿Cómo se distribuyen las palabras y los espacios en el cartel?","why":"La distribución describe la composición visual del aviso. Para estudiar su recepción habría que considerar también en qué situación se encuentran quienes lo leen."},{"text":"¿Qué función gramatical cumple el verbo «conversa» en la oración?","why":"Esta pregunta se concentra en cómo se construye la instrucción. El contexto de recepción incluye a quienes la leen y lo que están haciendo en la biblioteca."},{"text":"¿Cómo entienden el aviso quienes estudian allí y quienes llegan en una visita guiada?","why":"Comparar los dos grupos permite investigar cómo influye lo que cada uno hace en la biblioteca en su manera de entender el mismo aviso."}],"correct":2},"S10":{"id":"S10","topic":"naturaleza","q":"¿Qué es un código cultural?","options":[{"text":"El conjunto de circunstancias en que una persona recibe un mensaje.","why":"Las circunstancias de un encuentro constituyen su contexto. El código reúne las convenciones que permiten reconocer qué significa un gesto en ese encuentro."},{"text":"El conjunto de convenciones compartidas que orienta la interpretación de los signos.","why":"Quienes aprenden una convención pueden reconocer el sentido de una práctica. Por ejemplo, en una familia ofrecer agua a quien llega puede entenderse como un gesto de bienvenida."},{"text":"El sentido particular que una persona atribuye a un gesto en una ocasión.","why":"Esa es una interpretación concreta. El código aporta convenciones que varias personas pueden usar al interpretar ese gesto."}],"correct":1},"S11":{"id":"S11","topic":"grecia","q":"En la medicina griega, observar un síntoma permitía formular un pronóstico. ¿Qué problema del signo se reconoce en esa práctica?","options":[{"text":"Cómo pasar de algo observable a una conclusión sobre lo que puede ocurrir.","why":"El síntoma se interpreta a partir de la experiencia para anticipar el posible curso de una enfermedad."},{"text":"Cómo acordar un nombre para una sensación corporal.","why":"Nombrar una sensación es un problema de denominación. Formular un pronóstico implica inferir un curso posible a partir de lo observado."},{"text":"Cómo expresar mediante un gesto la intención de recibir ayuda.","why":"Pedir ayuda supone comunicar una intención. Un síntoma puede orientar un pronóstico aunque el paciente no intente comunicarlo."}],"correct":0},"S19":{"id":"S19","topic":"medioevo_modernidad","q":"Para Descartes, ¿qué uso de los signos permite reconocer que alguien expresa un pensamiento?","options":[{"text":"Combinar expresiones para responder al sentido de una situación nueva.","why":"Descartes destaca la capacidad de ajustar lo que se dice a circunstancias diversas. Su ejemplo distingue ese uso de la repetición de respuestas preparadas."},{"text":"Repetir con exactitud una frase que se ha aprendido de memoria.","why":"La reproducción de una frase muestra que puede repetirse. Descartes busca explicar la capacidad de responder con sentido en situaciones distintas."},{"text":"Pronunciar con claridad cada uno de los sonidos de una lengua.","why":"La dicción permite reconocer sonidos. El criterio cartesiano incluye la capacidad de usar signos para expresar pensamientos según la situación."}],"correct":0},"S20":{"id":"S20","topic":"medioevo_modernidad","q":"Según la Lógica de Port Royal, ¿qué ocurre cuando una persona considera un plano como signo de un edificio?","options":[{"text":"La idea del plano se limita a sus dimensiones y a la textura del papel.","why":"Así se considera el plano como objeto material. Leerlo como signo exige atender también a lo que representa."},{"text":"La idea del plano conduce a la idea del edificio representado.","why":"Port Royal distingue dos ideas relacionadas en el signo, la de lo que representa y la de aquello representado. El plano se lee por la relación que guarda con el edificio."},{"text":"La idea del edificio surge solo si quien lee el plano ya lo visitó.","why":"El plano puede representar un edificio para quien nunca lo ha visto. Lo decisivo es comprender su función de representación."}],"correct":1},"S22":{"id":"S22","topic":"investigacion","q":"Un equipo esperaba que el material A rayara al material B, pero la marca no apareció. ¿Qué decisión expresa el falibilismo de Peirce?","options":[{"text":"Dar por invertida la relación de dureza después de ese intento.","why":"Una marca ausente no basta para afirmar que B raya A. El falibilismo exige estar dispuesto a revisar la conclusión a la luz de pruebas pertinentes."},{"text":"Conservar la comparación inicial porque el equipo ya la aceptaba.","why":"El acuerdo previo explica la expectativa, pero deja pendiente el resultado inesperado. Una creencia falible puede revisarse mediante nuevas pruebas."},{"text":"Comprobar las condiciones y revisar la conclusión según los resultados.","why":"El resultado inesperado da al equipo una razón para dudar. El falibilismo permite mantener, precisar o corregir la conclusión tras contrastarla."}],"correct":2},"S23":{"id":"S23","topic":"investigacion","q":"Al analizar un golpe en la mesa, ¿qué descripción corresponde a la secundidad o segundidad?","options":[{"text":"El carácter seco que podría tener ese sonido.","why":"Considerar cómo podría sonar el golpe ilustra la primeridad. La secundidad requiere atender a un encuentro que ocurrió de hecho."},{"text":"La interrupción que ese golpe produjo en una conversación.","why":"La secundidad aparece en el encuentro efectivo. Un golpe particular interrumpió esa conversación en un momento concreto."},{"text":"El acuerdo que asigna a ese golpe el cierre del debate.","why":"El acuerdo que media entre el golpe y su sentido ilustra la terceridad. La secundidad se aprecia en el hecho concreto de que el golpe interrumpió a alguien."}],"correct":1},"S25":{"id":"S25","topic":"triada","q":"El timbre suena a las diez y Ana entiende que empieza el recreo. ¿Qué funciona como representamen para Ana?","options":[{"text":"El comienzo del recreo que anuncia el colegio.","why":"El comienzo del recreo es el objeto al que remite el toque. El representamen es el sonido mediante el cual Ana reconoce ese acontecimiento."},{"text":"El sonido del timbre que Ana oye a esa hora.","why":"El sonido cumple la función de representar algo para Ana. En el horario que ella conoce, ese toque remite al comienzo del recreo."},{"text":"La comprensión de Ana de que empieza el descanso.","why":"Lo que Ana entiende es el interpretante. El representamen de esa comprensión es el sonido que ella oye a las diez."}],"correct":1},"S26":{"id":"S26","topic":"triada","q":"Una estudiante lee un aviso que anuncia el traslado de su clase al aula 204. En esta tríada, ¿cuál es el objeto del aviso?","options":[{"text":"Las palabras impresas que la estudiante lee en el aviso.","why":"Las palabras forman el signo que la estudiante percibe. El objeto es aquello de lo que informa el texto, el traslado de la clase."},{"text":"La conclusión de la estudiante de que debe ir al aula 204.","why":"Esa conclusión expresa cómo la estudiante entendió el aviso. El objeto es el cambio de aula al que esa interpretación se refiere."},{"text":"El traslado de la clase al aula que se indica.","why":"El objeto es aquello acerca de lo cual informa el signo. En este caso es el traslado anunciado, que la estudiante conoce al leer el aviso."}],"correct":2},"S31":{"id":"S31","topic":"objetos","q":"En el retrato ecuestre, la posición elevada y el brazo que señala permiten leer un gesto de mando. ¿Qué aspecto corresponde al interpretante inmediato?","options":[{"text":"La posibilidad de reconocer un gesto de mando a partir de esos rasgos.","why":"El interpretante inmediato es la posibilidad de interpretación que ofrece el signo. La composición permite esa lectura incluso antes de conocer la respuesta de un espectador."},{"text":"La lectura que una estudiante comunica después de observar esos rasgos.","why":"Una lectura que alguien comunica ya ocurrió en una situación concreta. Es un interpretante dinámico. El inmediato concierne a la posibilidad de lectura que brinda la obra."},{"text":"La persona histórica a la que remite la figura que hace el gesto.","why":"La persona histórica es el objeto dinámico. El interpretante inmediato concierne a lo que se puede comprender a partir de la configuración del signo."}],"correct":0},"S33":{"id":"S33","topic":"clasificaciones","q":"McNabb compara una pelota de golf con la Luna llena. Si examinamos el signo en sí mismo, ¿qué funciona como cualisigno en esa comparación?","options":[{"text":"La blancura y la redondez que permiten evocar la Luna.","why":"El cualisigno es una cualidad en cuanto significa. Aquí el color y la forma pueden evocar la Luna llena al encarnarse en la pelota."},{"text":"La pelota individual que ocupa un lugar en esta maqueta.","why":"La pelota considerada como ejemplar situado corresponde al sinsigno. La pregunta se refiere a las cualidades que permiten evocar la Luna."},{"text":"La regla de un museo para rotular sus maquetas lunares.","why":"Una norma repetible para rotular funciona como legisigno. En la comparación de McNabb, el cualisigno está en la blancura y la redondez que evocan la Luna."}],"correct":0}}</script>
+<script>
+'use strict';
+const bank=JSON.parse(document.getElementById('question-bank').textContent);
+const topics=JSON.parse(document.getElementById('topic-names').textContent);
+const previous=JSON.parse(document.getElementById('previous-items').textContent);
+const revisedItems=new Map(bank.map(item=>[item.id,item]));
+const previousItems=new Map([...revisedItems,...Object.entries(previous)]);
+const versions={v1:previousItems,v2:revisedItems};
+const labels={ordered:'Por temas',random:'Aleatorio'};
+const originalDescriptions={ordered:'Elige uno o varios temas para practicar.',random:'Recorre las mismas 40 preguntas en un orden distinto.'};
+const storagePrefix='uce.semiotica.practica.';
+const sessions={};
+const topicCodes=Object.keys(topics);
+const topicCounts=new Map(topicCodes.map(code=>[code,bank.filter(item=>item.topic===code).length]));
+let currentTopics=topicCodes;
+let currentKey;
+let lastTopics;
+let preferRevised=false;
+let mode;
+let session;
+let items;
+const $=id=>document.getElementById(id);
+const element=(tag,cls,txt)=>{const node=document.createElement(tag);if(cls)node.className=cls;if(txt!==undefined)node.textContent=txt;return node};
+function shuffled(values){
+ const list=[...values];
+ for(let i=list.length-1;i>0;i--){const other=Math.floor(Math.random()*(i+1));[list[i],list[other]]=[list[other],list[i]]}
+ return list;
+}
+function questionIds(codes){
+ return codes.flatMap(code=>bank.filter(item=>item.topic===code).map(item=>item.id));
+}
+function topicKey(codes){
+ return codes.length===topicCodes.length?'ordered':'ordered.'+codes.join('.');
+}
+function readSavedSession(key,version,ids){
+ try{
+  const saved=JSON.parse(localStorage.getItem(storagePrefix+version+'.'+key));
+  const savedBank=versions[version];
+  if(!saved||!Array.isArray(saved.order)||saved.order.length!==ids.length||new Set(saved.order).size!==ids.length||!saved.order.every(id=>ids.includes(id)))return null;
+  if(!Number.isInteger(saved.index)||saved.index<0||saved.index>ids.length||!Array.isArray(saved.responses))return null;
+  if(saved.responses.length<saved.index||saved.responses.length>Math.min(ids.length,saved.index+1))return null;
+  if(!saved.responses.every((n,i)=>Number.isInteger(n)&&n>=0&&n<savedBank.get(saved.order[i]).options.length))return null;
+  if(version==='v1'&&!saved.responses.length)return null;
+  return {...saved,version};
+ }catch{return null}
+}
+function readSession(key,ids=questionIds(topicCodes)){
+ return sessions[key]||readSavedSession(key,'v2',ids)||readSavedSession(key,'v1',ids);
+}
+function save(){
+ sessions[currentKey]=session;
+ try{localStorage.setItem(storagePrefix+session.version+'.'+currentKey,JSON.stringify(session))}catch{}
+}
+function modeLabel(){
+ return 'Modo '+labels[mode].toLocaleLowerCase('es')+(session.version==='v1'?' · Versión anterior':'');
+}
+function show(view){
+ for(const id of ['home','topic-picker','quiz','finished'])$(id).hidden=id!==view;
+}
+function focusAtTop(id){
+ $(id).focus({preventScroll:true});
+ window.scrollTo(0,0);
+}
+function home(focus){
+ show('home');
+ for(const key of Object.keys(labels)){
+  const saved=readSession(key);
+  let description=originalDescriptions[key];
+  if(saved&&saved.index<bank.length){description='Continuar desde la pregunta '+(saved.index+1)+' de '+bank.length+'.'}
+  if(saved&&saved.index===bank.length)description='Práctica completada. Consultar los resultados.';
+  if(key==='ordered')description=originalDescriptions.ordered;
+  const legacy=saved?.version==='v1';
+  if(legacy)description='Versión anterior. '+description;
+  $(key+'-revised').hidden=!legacy;
+  $(key+'-description').textContent=description;
+ }
+ if(focus)focusAtTop('home-title');
+}
+function lastSelection(){
+ if(lastTopics)return lastTopics;
+ try{
+  const saved=JSON.parse(localStorage.getItem(storagePrefix+'temas'));
+  if(Array.isArray(saved)){
+   const codes=topicCodes.filter(code=>saved.includes(code));
+   if(codes.length)return codes;
+  }
+ }catch{}
+ return readSession('ordered')?topicCodes:[];
+}
+const selectedCodes=()=>Array.from($('topic-options').querySelectorAll('input:checked'),box=>box.value);
+function updatePicker(){
+ const codes=selectedCodes(),ids=questionIds(codes);
+ const all=$('select-all-topics');
+ all.checked=codes.length===topicCodes.length;
+ all.indeterminate=Boolean(codes.length&&!all.checked);
+ const saved=codes.length?readSession(topicKey(codes),ids):null;
+ const resume=saved&&!(preferRevised&&saved.version==='v1');
+ let count=codes.length+(codes.length===1?' tema':' temas')+' · '+ids.length+(ids.length===1?' pregunta':' preguntas');
+ let action='Comenzar práctica';
+ if(resume){
+  if(saved.version==='v1')count+=' · Versión anterior';
+  if(saved.index===ids.length){action='Ver resultados';count+=' · Práctica completada'}
+  else{action='Continuar práctica';count+=' · Pregunta '+(saved.index+1)+' de '+ids.length}
+ }
+ $('selection-count').textContent=count;
+ $('topic-start').disabled=!codes.length;
+ $('topic-start').textContent=action;
+ $('topic-revised').hidden=!(resume&&saved.version==='v1');
+}
+function openPicker(codes=lastSelection(),revised=false){
+ preferRevised=revised;
+ for(const box of $('topic-options').querySelectorAll('input'))box.checked=codes.includes(box.value);
+ updatePicker();show('topic-picker');focusAtTop('picker-title');
+}
+for(const code of topicCodes){
+ const row=element('label','pick-topic'),box=element('input');
+ box.type='checkbox';box.value=code;
+ row.append(box,element('span','',topics[code]),element('small','',topicCounts.get(code)+' preguntas'));
+ $('topic-options').append(row);
+}
+$('topic-options').addEventListener('change',()=>{preferRevised=false;updatePicker()});
+$('select-all-topics').addEventListener('change',()=>{
+ for(const box of $('topic-options').querySelectorAll('input'))box.checked=$('select-all-topics').checked;
+ preferRevised=false;updatePicker();
+});
+$('topic-start').addEventListener('click',()=>start('ordered',preferRevised,selectedCodes()));
+$('topic-revised').addEventListener('click',()=>start('ordered',true,selectedCodes()));
+$('picker-home').addEventListener('click',()=>home(true));
+function start(key,fresh=false,codes=topicCodes){
+ if(!codes.length)return;
+ mode=key;
+ currentTopics=codes;
+ currentKey=key==='random'?key:topicKey(codes);
+ if(key==='ordered'){
+  lastTopics=codes;
+  try{localStorage.setItem(storagePrefix+'temas',JSON.stringify(codes))}catch{}
+ }
+ const ids=questionIds(codes);
+ session=(!fresh&&readSession(currentKey,ids))||{version:'v2',order:key==='random'?shuffled(ids):ids,index:0,responses:[]};
+ items=versions[session.version];
+ save();
+ $('change-topics').hidden=$('end-topics').hidden=key!=='ordered';
+ if(session.index===ids.length){finish();return}
+ show('quiz');renderQuestion();focusAtTop('question');
+}
+function renderQuestion(){
+ const item=items.get(session.order[session.index]);
+ $('mode').textContent=modeLabel();
+ $('position').textContent='Pregunta '+(session.index+1)+' de '+session.order.length;
+ $('progress').max=session.order.length;
+ $('topic').textContent=topics[item.topic];
+ $('question').textContent=item.q;
+ const answers=$('answers');
+ answers.replaceChildren();
+ item.options.forEach((opt,i)=>{
+  const button=element('button','option');button.type='button';
+  const letter=element('span','letter','ABC'[i]);letter.setAttribute('aria-hidden','true');
+  const copy=element('span','answer-text',opt.text);
+  button.append(letter,copy);button.addEventListener('click',()=>answer(i));answers.append(button);
+ });
+ $('feedback').hidden=true;$('next').hidden=true;
+ $('progress').value=session.responses.length;
+ if(session.responses.length>session.index)reveal(false);
+}
+function answer(index){
+ if(session.responses.length>session.index)return;
+ session.responses.push(index);save();reveal(true);
+}
+function reveal(moveFocus){
+ const item=items.get(session.order[session.index]);
+ const picked=session.responses[session.index],right=item.correct,ok=picked===right;
+ Array.from($('answers').children).forEach((button,i)=>{
+  button.setAttribute('aria-disabled','true');button.tabIndex=-1;
+  if(i!==picked&&i!==right)return;
+  button.classList.add(i===right?'good':'bad');
+  const status=i===right?(ok?'Tu respuesta · Correcta':'Respuesta correcta'):'Tu respuesta';
+  button.lastElementChild.append(element('span','tag',status));
+ });
+ $('verdict').textContent=ok?'Respuesta correcta':'Respuesta incorrecta';
+ $('reason').textContent=item.options[picked].why;
+ $('correct-reason').hidden=ok;
+ $('correct-reason').textContent=ok?'':'La respuesta correcta es la opción '+'ABC'[right]+'. '+item.options[right].text;
+ $('feedback').className=ok?'notice':'notice error';
+ $('feedback').hidden=false;$('next').hidden=false;
+ $('next').textContent=session.index===session.order.length-1?'Ver resultados':'Siguiente pregunta';
+ $('progress').value=session.responses.length;
+ if(moveFocus)$('feedback').focus();
+}
+function finish(){
+ show('finished');
+ const missed=session.order.filter((id,i)=>items.get(id).correct!==session.responses[i]);
+ $('score').textContent='Respondiste correctamente '+(session.order.length-missed.length)+' de '+session.order.length+' preguntas.';
+ $('result-mode').textContent=modeLabel();
+ $('results').replaceChildren();
+ Object.entries(topics).forEach(([code,title])=>{
+  const subset=session.order.map(id=>items.get(id)).filter(item=>item.topic===code);
+  if(!subset.length)return;
+  const li=element('li');li.append(element('span','',title),element('b','',(subset.length-subset.filter(item=>missed.includes(item.id)).length)+' / '+subset.length));$('results').append(li);
+ });
+ $('review').open=false;$('review').hidden=!missed.length;$('review-list').replaceChildren();
+ $('review-label').textContent='Repasar '+missed.length+(missed.length===1?' respuesta incorrecta':' respuestas incorrectas');
+ for(const id of missed){
+  const item=items.get(id),i=session.order.indexOf(id),chosen=item.options[session.responses[i]],right=item.options[item.correct];
+  const row=element('div','review-item');
+  row.append(element('h3','',item.q),element('p','','Elegiste la opción '+'ABC'[session.responses[i]]+'. '+chosen.text+' '+chosen.why),element('p','','La opción correcta es la '+'ABC'[item.correct]+'. '+right.text+' '+right.why));
+  $('review-list').append(row);
+ }
+ focusAtTop('results-title');
+}
+$('ordered').addEventListener('click',()=>openPicker());
+$('ordered-revised').addEventListener('click',()=>openPicker(topicCodes,true));
+$('random').addEventListener('click',()=>start('random'));
+$('random-revised').addEventListener('click',()=>start('random',true));
+$('change-topics').addEventListener('click',()=>openPicker(currentTopics));
+$('end-topics').addEventListener('click',()=>openPicker(currentTopics));
+$('home-link').addEventListener('click',()=>home(true));$('end-home').addEventListener('click',()=>home(true));
+$('next').addEventListener('click',()=>{
+ if(session.responses.length<=session.index)return;
+ session.index++;save();
+ if(session.index===session.order.length){finish();return}
+ renderQuestion();focusAtTop('question');
+});
+$('repeat').addEventListener('click',()=>start(mode,true,currentTopics));home(false);
+</script>
+</body></html>
